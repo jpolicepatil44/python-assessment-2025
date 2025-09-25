@@ -1,0 +1,32 @@
+# def fun(n):
+#     if n==1:
+#         return 0
+#     elif n%2==0:
+#         return 1+fun(n//2)
+#     else:
+#         return 1+min(fun(n-1),fun(n+1))
+# n=int(input("enter the num:"))
+# print(fun(n))
+
+# stack=[]
+# stack.append(3)
+# stack.append(5)
+# stack.append(6)
+# stack.append(9)
+# stack.append(1)
+# stack.pop()
+# stack.pop()
+# print(stack)
+
+stack="ab" * "c" ** "def"
+stack.append("a")
+stack.append("b")
+stack.pop("b")
+stack.append("c")
+stack.pop("c")
+stack.pop("a")
+stack.append("d")
+stack.append("e")
+stack.append("f")
+stack.pop()
+print(stack)
